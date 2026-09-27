@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Mentions légales</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#0d1224" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1224'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='%23ff7a59' text-anchor='middle'%3E%26lt;/%26gt;%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .legal { max-width: 760px; }
+    .legal h2 { font-size: 1.25rem; margin: 32px 0 8px; }
+    .legal p { color: var(--muted); }
+    .legal a:not(.btn) { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main class="section">
+    <div class="container legal">
+      <a href="index.html" class="btn btn-ghost btn-small">← Retour au site</a>
+      <h1 class="section-title" style="margin-top:30px">Mentions légales</h1>
+
+      <h2>Éditrice du site</h2>
+      <p><span data-bind="nom"></span> — Développeuse web freelance — <span data-bind="ville"></span><br />
+        Email : <a data-bind="email" data-bind-href="mailto" href="#"></a> · WhatsApp : <span data-bind="whatsapp-affiche"></span></p>
+
+      <h2>Hébergement</h2>
+      <p data-bind="hebergeur"></p>
+
+      <h2>Propriété intellectuelle</h2>
+      <p>Les textes, images et réalisations présentés sur ce site appartiennent à leur autrice ou à ses clients. Toute reproduction sans autorisation est interdite.</p>
+
+      <h2>Données personnelles</h2>
+      <p>Les informations envoyées via les formulaires (nom, téléphone, email, message, témoignage) servent uniquement à répondre à votre demande et à publier les témoignages que vous avez accepté de partager. Elles ne sont jamais revendues. Vous pouvez demander leur modification ou leur suppression à tout moment en me contactant.</p>
+
+      <h2>Cookies</h2>
+      <p>Ce site n'utilise aucun cookie publicitaire ni outil de suivi.</p>
+    </div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/mentions.js"></script>
+</body>
+</html>
