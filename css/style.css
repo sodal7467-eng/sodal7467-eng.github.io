@@ -1,7 +1,6 @@
 /* ============ VARIABLES (change les couleurs ici) ============
-   Thème sombre par défaut. Le thème clair s'applique si le visiteur
-   l'a choisi (bouton ☀️/🌙, data-theme="light") ou si son appareil
-   est réglé en clair et qu'il n'a rien choisi. */
+   Thème sombre par défaut. Le thème clair s'applique seulement si le
+   visiteur l'a choisi avec le bouton ☀️/🌙 (data-theme="light"). */
 :root {
   --bg: #0d1224;
   --bg-alt: #121a33;
@@ -26,29 +25,6 @@
   --font-title: "Space Grotesk", system-ui, sans-serif;
   --font-text: "Inter", system-ui, sans-serif;
   color-scheme: dark;
-}
-/* Appareil en mode clair, sans choix du visiteur (ou JavaScript désactivé) */
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) {
-    --bg: #f7f5f2;
-    --bg-alt: #efeae4;
-    --card: #ffffff;
-    --text: #1a1f36;
-    --muted: #5a6380;
-    --accent-ink: #c2410c;
-    --line: rgba(26, 31, 54, .09);
-    --line-strong: rgba(26, 31, 54, .16);
-    --track: rgba(26, 31, 54, .12);
-    --header-bg: rgba(247, 245, 242, .88);
-    --title-grad: linear-gradient(90deg, #1a1f36, #7a3322 60%, #c2410c);
-    --tag-bg: rgba(124, 92, 255, .12);
-    --tag-text: #5236c9;
-    --ok: #1a7f4b;
-    --err: #c62828;
-    --blob-opacity: .22;
-    --shadow: 0 18px 40px rgba(26, 31, 54, .10);
-    color-scheme: light;
-  }
 }
 /* Choix explicite du visiteur */
 :root[data-theme="light"] {

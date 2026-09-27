@@ -1,12 +1,11 @@
 /* =========================================================
    Thème clair / sombre
    Chargé dans le <head> (avant l'affichage) pour éviter un flash
-   de la mauvaise couleur. Choix du visiteur gardé dans le navigateur ;
-   sinon on suit le réglage de son téléphone / ordinateur.
+   de la mauvaise couleur. Sombre par défaut ; le choix du visiteur
+   (bouton ☀️/🌙) est gardé dans son navigateur.
    ========================================================= */
 (() => {
   const root = document.documentElement;
-  const media = window.matchMedia("(prefers-color-scheme: light)");
   const lire = () => { try { return localStorage.getItem("theme"); } catch { return null; } };
   const ecrire = v => { try { localStorage.setItem("theme", v); } catch {} };
 
@@ -22,10 +21,7 @@
     }
   };
 
-  appliquer(lire() || (media.matches ? "light" : "dark"));
-
-  // L'appareil change de mode (ex. le soir) : on suit, sauf si le visiteur a choisi
-  media.addEventListener("change", e => { if (!lire()) appliquer(e.matches ? "light" : "dark"); });
+  appliquer(lire() || "dark");
 
   document.addEventListener("DOMContentLoaded", () => {
     appliquer(root.dataset.theme);
