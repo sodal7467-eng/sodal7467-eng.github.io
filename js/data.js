@@ -29,7 +29,7 @@ const SITE = {
   formspreeContact: "",
   formspreeTemoignage: "",
 
-  stats: { projets: 6, clients: 3, technos: 8 },
+  stats: { projets: 6, clients: 1, technos: 8 },
 
   socials: [                       // ajoute LinkedIn / Instagram ici quand tu as les liens
     { nom: "GitHub", url: "https://github.com/sodal7467-eng" }
@@ -68,6 +68,17 @@ const PROJETS = [
     technos: ["PHP", "MySQL", "PDF (dompdf)", "HTML / CSS"],
     resultat: "Les enseignants saisissent les notes, les moyennes et les rangs sont calculés automatiquement et les bulletins de toute une classe sont générés en PDF en un clic. L'école gère aussi les élèves (import depuis Excel), les emplois du temps, les absences, les paiements et un espace parents.",
     lien: "#", code: "#"
+  },
+  {
+    titre: "ESSIM — École Supérieure de Santé",
+    categorie: "Gestion",
+    image: "assets/projets/essim.png",
+    resume: "Site de l'école, pré-inscription en ligne et plateforme de gestion complète.",
+    contexte: "Une école de santé de Dakar voulait un site vitrine pour présenter ses 7 filières, recevoir les pré-inscriptions en ligne et gérer étudiants, notes, paiements et emplois du temps au même endroit.",
+    role: "Conception et développement complet : site public, pré-inscription avec pièces jointes, espaces étudiant et enseignant, back-office d'administration et mise en ligne.",
+    technos: ["Laravel", "PHP", "MySQL", "HTML / CSS"],
+    resultat: "Les candidats s'inscrivent en ligne et suivent leur dossier. Les étudiants consultent notes, bulletins, emploi du temps et paiements ; les enseignants saisissent notes et absences ; l'administration pilote candidatures, paiements, boutique et statistiques de visites.",
+    lien: "https://essim-sante.com", code: "#"
   }
 ];
 
