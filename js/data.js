@@ -29,7 +29,7 @@ const SITE = {
   formspreeContact: "",
   formspreeTemoignage: "",
 
-  stats: { projets: 6, clients: 1, technos: 8 },
+  stats: { projets: 4, clients: 1, technos: 8 },
 
   socials: [                       // ajoute LinkedIn / Instagram ici quand tu as les liens
     { nom: "GitHub", url: "https://github.com/sodal7467-eng" }
