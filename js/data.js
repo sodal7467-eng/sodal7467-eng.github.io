@@ -79,6 +79,17 @@ const PROJETS = [
     technos: ["Laravel", "PHP", "MySQL", "HTML / CSS"],
     resultat: "Les candidats s'inscrivent en ligne et suivent leur dossier. Les étudiants consultent notes, bulletins, emploi du temps et paiements ; les enseignants saisissent notes et absences ; l'administration pilote candidatures, paiements, boutique et statistiques de visites.",
     lien: "https://essim-sante.com", code: "#"
+  },
+  {
+    titre: "Satin Intime",
+    categorie: "E-commerce",
+    image: "assets/projets/satinintime.png",
+    resume: "Boutique en ligne de lingerie et beauté, avec tontines et espace de gestion.",
+    contexte: "Une boutique de lingerie, nuisettes et coffrets cadeaux à Dakar voulait vendre en ligne avec une livraison discrète, et proposer à ses clientes de payer leurs articles par tontine (versements échelonnés).",
+    role: "Conception et développement complet : boutique et panier, commande, système de tontines avec suivi par la cliente, et espace d'administration. Mise en ligne incluse.",
+    technos: ["Laravel", "PHP", "MySQL", "HTML / CSS"],
+    resultat: "Les clientes parcourent le catalogue, commandent en ligne ou s'inscrivent à une tontine et suivent leurs versements. La gérante gère ses produits (avec photos), ses commandes, ses tontines, ses achats, ses finances et les statistiques de visites depuis un seul espace.",
+    lien: "https://satinintime.com", code: "#"
   }
 ];
 
